@@ -1,85 +1,93 @@
-# Job Market Analysis and TMDB Web Scraping
+# TMDB Web Scraping
 
 ## Project Overview
 
-This academic project explores data collection, web scraping, data analysis, and visualization through two practical case studies.
+An academic Python-based web scraping project focused on extracting
+and organizing movie information from The Movie Database (TMDB).
 
-- Analysis of the Data Scientist job market in India.
-- Extraction and integration of movie information from The Movie Database (TMDB).
+The project demonstrates fundamental web scraping techniques,
+HTML parsing, multi-page data extraction, and data integration
+using Pandas DataFrames.
+
+## Project Objectives
+
+- Retrieve webpage content using HTTP requests.
+- Parse HTML content using BeautifulSoup.
+- Extract movie titles, audience ratings, genres, and cast information.
+- Navigate multiple pages using pagination.
+- Organize extracted information into structured DataFrames.
+- Integrate multiple datasets using Pandas.
 
 ## Technologies Used
 
 - Python
-- Pandas
-- BeautifulSoup
 - Requests
+- BeautifulSoup4
+- Pandas
 - Jupyter Notebook
 - HTML Parsing
-- Data Visualization
+- urllib.parse
 
-## Part A: Job Market Analysis
+## Project Workflow
 
-An exploratory study of the Indian Data Scientist job market, completed in December 2023.
+1. Retrieve HTML content from TMDB.
+2. Inspect and parse the webpage structure.
+3. Extract movie titles, URLs, and audience ratings.
+4. Collect movie information across five listing pages.
+5. Retrieve genre and cast information from individual movie pages.
+6. Create separate Pandas DataFrames.
+7. Merge the extracted datasets using movie URLs.
 
-### Objectives
+## Data Attributes
 
-- Examine job titles and educational qualifications.
-- Explore geographical distribution of job opportunities.
-- Identify relevant technical skills.
-- Visualize salary ranges and skill requirements.
-
-[View Job Market Analysis Report](Job_Market_Analysis.pdf)
-
-## Part B: TMDB Web Scraping
-
-A Python-based web scraping project designed to extract and organize movie information from TMDB.
-
-### Key Features
-
-- HTTP requests and response handling.
-- HTML parsing using BeautifulSoup.
-- Movie title and URL extraction.
-- User rating extraction.
-- Genre and cast information extraction.
-- Multi-page data collection.
-- DataFrame creation using Pandas.
-- Integration of multiple datasets using DataFrame merges.
-
-[View Jupyter Notebook](tmdb_scraping.ipynb)
+| Attribute | Description |
+|-----------|-------------|
+| Movie Title | Name of the movie |
+| Movie URL | Link to the movie's TMDB page |
+| Rating | TMDB audience rating |
+| Genre | Movie genre classifications |
+| Cast | Actor names and associated characters |
 
 ## Repository Structure
 
-| File | Description |
-| --- | --- |
-| Job_Market_Analysis.pdf | Job market analysis report |
-| tmdb_scraping.ipynb | Python web scraping notebook |
-| README.md | Project documentation |
+- `tmdb_scraping.ipynb` - Academic web scraping notebook
+- `README.md` - Project documentation
+- `.gitignore` - Git exclusion rules
+
+## Notebook
+
+[View TMDB Web Scraping Notebook](tmdb_scraping.ipynb)
+
+## Data Source
+
+The Movie Database (TMDB)
+
+https://www.themoviedb.org/
+
+## Historical Context and Limitations
+
+This repository preserves an earlier academic web scraping project
+and its historical notebook outputs.
+
+The saved results represent movie listings available at the time
+of the original assignment and are not intended to reflect current
+TMDB rankings or ratings.
+
+The notebook has not been revalidated against the current website.
+Some cells may require corrections or execution-order adjustments
+before the notebook can be reproduced from a fresh Python session.
 
 ## Skills Demonstrated
 
-- Python Programming
 - Web Scraping
 - Data Collection
-- Exploratory Data Analysis
-- Data Visualization
+- HTML Parsing
+- Python Programming
+- DataFrame Manipulation
 - Data Integration
+- Pagination
 - Exception Handling
-- Technical Documentation
-
-## Limitations
-
-This repository contains original academic coursework completed in 2023. The job market report represents a historical exploratory study rather than current market statistics.
-
-The notebook requires further testing and may need updates due to changes in website structure and access policies.
-
-## Academic Background
-
-- Course: Foundations of Information
-- Learning Platform: Great Learning
-- Year: 2023
 
 ## Author
 
 Hema Priya Prakash
-
-GitHub: [hema2101](https://github.com/hema2101)
